@@ -1,3 +1,5 @@
+Here's how `program.scala` should look, after you've implemented your DSL:
+
 ```
 package dsls.regex
 
