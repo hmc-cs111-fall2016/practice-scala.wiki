@@ -1,19 +1,20 @@
 | You...      | Should critique...          |
 | ----------- | --------------------------- |
-| Anna C.     | Julien C.                   |
+| Anna C.     | Ross W.                     |
 | Anthony R.  | Farhan A.                   |
-| Daniel S.   | Daniel S.                   |
-| Daniel Z.   | Anthony R.                  |
-| Farhan A.   | Ross W.                     |
-| Jeb B.      | Renata P.                   |
-| Jon L.      | Anna C.                     |
-| Julien C.   | Woky P.                     |
-| Justin C.   | Tiffany F.                  |
+| Daniel S.   | Anna C.                     |
+| Daniel Z.   | Daniel S.                   |
+| Farhan A.   | Anthony R.                  |
+| Jeb B.      | Michael S.                  |
+| Jon L.      | Julien C.                   |
+| Julien C.   | Samantha A.                 |
+| Justin C.   | Renata P.                   |
 | Samantha A. | Daniel Z.                   |
-| Matt B.     | Jon L.                      |
-| Michael S.  | Matt B.                     |
-| Renata P.   | Jeb B.                      |
-| Ross W.     | Samantha A                  |
-| Sophia S.   | Michael S.                  |
-| Tiffany F.  | Sophia S.                   |
-| Woky P.     | Justin C.                   |
+| Matt B.     | Woky P.                     |
+| Michael S.  | Jon L.                      |
+| Renata P.   | Tiffany F.                  |
+| Ross W.     | Sophia S.                   |
+| Sophia S.   | Matt B.                     |
+| Tiffany F.  | Justin C.                   |
+| Woky P.     | Jeb B.                      |
+   
